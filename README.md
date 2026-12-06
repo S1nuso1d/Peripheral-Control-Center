@@ -1,5 +1,9 @@
 # Peripheral Control Center
 
+<p>
+  <a href="https://github.com/S1nuso1d/Peripheral-Control-Center/actions/workflows/ci.yml"><img src="https://github.com/S1nuso1d/Peripheral-Control-Center/actions/workflows/ci.yml/badge.svg" alt="Peripheral Control Center CI"></a>
+</p>
+
 **A Windows desktop application for discovering and monitoring connected PC peripherals.**
 
 Peripheral Control Center brings battery information from supported wireless devices into one place: the Windows system tray, a compact taskbar widget, and a popup with battery history.
